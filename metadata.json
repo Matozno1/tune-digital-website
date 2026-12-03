@@ -1,0 +1,6 @@
+{
+  "name": "Tune Digital",
+  "description": "Tune Digital helps creators and online business owners selling physical products build, improve, and optimize their storefronts through Online Store Design, Store Optimization, SEO, and Digital Marketing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
